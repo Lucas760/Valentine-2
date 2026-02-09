@@ -1,0 +1,10 @@
+body {
+    /* This adds a 40% dark tint over your image */
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                url('./picture/eric-prouzet-mAaJ2QzsFKM-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+}
+h1 {
+    text-align: center;
+}
